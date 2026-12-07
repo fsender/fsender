@@ -54,11 +54,11 @@
 </a>
 
 <h3>📊 GitHub Stats</h3>
-<!-- ⑤ 统计双卡(tokyonight 主题,与主色系协调) -->
+<!-- ⑤ 统计:横幅徽章由本仓库 Actions 通过官方 GraphQL API 自渲染(零第三方依赖);
+     streak 卡来自 demolab.com -->
 <div align="center">
-  <a href="https://github.com/fsender">
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=fsender&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="fsender's github stats" />
-  </a>
+  <img src="https://raw.githubusercontent.com/fsender/fsender/output/badges/stats.svg" alt="fsender's github stats" />
+  <br/><br/>
   <a href="https://github.com/fsender">
     <img height="150" src="https://streak-stats.demolab.com?user=fsender&theme=tokyonight&hide_border=true" alt="commit streak" />
   </a>

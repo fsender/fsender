@@ -33,6 +33,12 @@ jobs:
         with:
           node-version: 20
 
+      - name: Generate GitHub stats badge
+        run: node scripts/stats-badge.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_LOGIN: ${{ github.repository_owner }}
+
       # 米哈游实时便笺徽章:
       #   MIHOYO_COOKIE 在仓库 Settings → Secrets → Actions 配置后再填
       - name: Generate mihoyo daily-note badges
