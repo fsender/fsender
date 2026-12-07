@@ -1,4 +1,4 @@
-# fsender/fse nder — 配置说明
+# fsender/fsender — 配置说明
 
 这个仓库是 GitHub Profile README(显示在 <https://github.com/fsender>)。
 主页里所有"动态"内容都由 `.github/workflows/deploy.yml` 自动生成,推送到 `output` 分支,README 只负责引用。
