@@ -17,38 +17,23 @@
 ⚡ 也写自动化工具,喜欢让重复劳动全部自己跑掉
 
 <h3>🧰 技术栈</h3>
-<!-- ③ 技术徽章(自然换行,可增删) -->
-<img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/-ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-<img src="https://img.shields.io/badge/-M5Stack-111111?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-<img src="https://img.shields.io/badge/-PlatformIO-FF2D20?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
-<img src="https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-<img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/-Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+<!-- ③ 技术徽章(必须 div 包裹 + 单行串联:GitHub 管线会把连续的裸 <img> 行拆成独立 <p>,导致竖排;可增删) -->
+<div>
+<img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /><img src="https://img.shields.io/badge/-ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" /><img src="https://img.shields.io/badge/-M5Stack-111111?style=for-the-badge&logoColor=white" /><img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" /><img src="https://img.shields.io/badge/-PlatformIO-FF2D20?style=for-the-badge&logoColor=white" /><img src="https://img.shields.io/badge/-STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" /><img src="https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /><img src="https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" /><img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><img src="https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" /><img src="https://img.shields.io/badge/-Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+</div>
 
 <h3>🤖 AI 编程狂热者</h3>
 <!-- 徽章链到各家模型的中文主页(非聊天页);GLM 徽章为仓库静态文件 assets/badge-glm.svg(shields 渲染 + 内嵌智谱官方花形 SVG),规避 GitHub camo 对超长 data-URI 的 414 限制 -->
-<a href="https://www.deepseek.com"><img src="https://img.shields.io/badge/-DeepSeek-4D6FE7?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" /></a>
-<a href="https://bigmodel.cn"><img src="https://raw.githubusercontent.com/fsender/fsender/main/assets/badge-glm.svg" alt="GLM · 智谱" /></a>
-<a href="https://www.moonshot.cn"><img src="https://img.shields.io/badge/-Kimi-131313?style=for-the-badge&logo=kimi&logoColor=white" alt="Kimi" /></a>
-<a href="https://www.minimax.cn"><img src="https://img.shields.io/badge/-MiniMax-24292F?style=for-the-badge&logo=minimax&logoColor=white" alt="MiniMax" /></a>
-<a href="https://www.alibabacloud.com/zh/solutions/generative-ai/qwen"><img src="https://img.shields.io/badge/-Qwen-615CED?style=for-the-badge&logo=qwen&logoColor=white" alt="Qwen" /></a>
-<a href="https://mimo.mi.com"><img src="https://img.shields.io/badge/-MiMo-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="MiMo" /></a>
+<div>
+<a href="https://www.deepseek.com"><img src="https://img.shields.io/badge/-DeepSeek-4D6FE7?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" /></a><a href="https://bigmodel.cn"><img src="https://raw.githubusercontent.com/fsender/fsender/main/assets/badge-glm.svg" alt="GLM · 智谱" /></a><a href="https://www.moonshot.cn"><img src="https://img.shields.io/badge/-Kimi-131313?style=for-the-badge&logo=kimi&logoColor=white" alt="Kimi" /></a><a href="https://www.minimax.cn"><img src="https://img.shields.io/badge/-MiniMax-24292F?style=for-the-badge&logo=minimax&logoColor=white" alt="MiniMax" /></a><a href="https://www.alibabacloud.com/zh/solutions/generative-ai/qwen"><img src="https://img.shields.io/badge/-Qwen-615CED?style=for-the-badge&logo=qwen&logoColor=white" alt="Qwen" /></a><a href="https://mimo.mi.com"><img src="https://img.shields.io/badge/-MiMo-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="MiMo" /></a>
+</div>
 
 <h3>🎮 米哈游实时面板</h3>
 <!-- ④ 体力徽章:.github/workflows/deploy.yml 每 30 分钟用米游社 API 自动刷新;
      配置方法见仓库 README 或 discussions;cookie 只存本仓库 Secrets -->
-<a href="https://github.com/fsender/fsender">
-  <img src="https://raw.githubusercontent.com/fsender/fsender/output/badges/genshin.svg" alt="genshin daily note" />
-</a>
-&nbsp;
-<a href="https://github.com/fsender/fsender">
-  <img src="https://raw.githubusercontent.com/fsender/fsender/output/badges/starrail.svg" alt="star rail daily note" />
-</a>
+<div>
+<a href="https://github.com/fsender/fsender"><img src="https://raw.githubusercontent.com/fsender/fsender/output/badges/genshin.svg" alt="genshin daily note" /></a> <a href="https://github.com/fsender/fsender"><img src="https://raw.githubusercontent.com/fsender/fsender/output/badges/starrail.svg" alt="star rail daily note" /></a>
+</div>
 
 <h3>📊 GitHub Stats</h3>
 <!-- ⑤ 统计:横幅徽章由本仓库 Actions 通过官方 GraphQL API 自渲染(零第三方依赖);
