@@ -1,0 +1,54 @@
+name: build profile assets
+
+# 生成的所有"动态资产"(贪吃蛇动画、米哈游体力徽章)推送到 output 分支,
+# README 通过 raw.githubusercontent.com/fsender/fsender/output/... 引用。
+# 公共仓库 Actions 免费;GITHUB_TOKEN 自动注入,不需要任何额外凭据。
+
+on:
+  schedule:
+    - cron: "*/30 * * * *" # 每 30 分钟刷新体力徽章(树脂 8 分钟/点,足够细了)
+  workflow_dispatch: # 支持手动触发
+  push:
+    branches: [main] # 改 README/脚本后立即重建一次
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      # 贪吃蛇:吃贡献格子动画(明暗双主题)
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # 米哈游实时便笺徽章:
+      #   MIHOYO_COOKIE 在仓库 Settings → Secrets → Actions 配置后再填
+      - name: Generate mihoyo daily-note badges
+        run: node scripts/mihoyo-note.mjs
+        env:
+          MIHOYO_COOKIE: ${{ secrets.MIHOYO_COOKIE }}
+          GENSHIN_UID: ${{ vars.GENSHIN_UID }}
+          GENSHIN_SERVER: ${{ vars.GENSHIN_SERVER }}
+          STARRAIL_UID: ${{ vars.STARRAIL_UID }}
+          STARRAIL_SERVER: ${{ vars.STARRAIL_SERVER }}
+
+      # 全部资产去 output 分支
+      - name: Push assets to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
