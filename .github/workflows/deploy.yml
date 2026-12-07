@@ -1,8 +1,9 @@
 name: build profile assets
 
-# 生成的所有"动态资产"(贪吃蛇动画、米哈游体力徽章)推送到 output 分支,
+# 生成的所有"动态资产"(统计横幅、米哈游体力徽章)推送到 output 分支,
 # README 通过 raw.githubusercontent.com/fsender/fsender/output/... 引用。
 # 公共仓库 Actions 免费;GITHUB_TOKEN 自动注入,不需要任何额外凭据。
+# (贪吃蛇动画已按需求移除;如需恢复,参考 github.com/Platane/snk)
 
 on:
   schedule:
@@ -19,15 +20,6 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-
-      # 贪吃蛇:吃贡献格子动画(明暗双主题)
-      - name: Generate snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - uses: actions/setup-node@v4
         with:

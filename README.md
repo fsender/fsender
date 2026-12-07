@@ -3,33 +3,30 @@
   fsender 的 GitHub Profile README — 方案 A:极简工程风
   ------------------------------------------------------------
   · 主色系:天蓝 #00EEFF → 紫 #6600FF;卡片主题 tokyonight
-  · 动态部分(米哈游徽章/贪吃蛇)由 .github/workflows/deploy.yml
+  · 动态部分(米哈游徽章/统计徽章)由 .github/workflows/deploy.yml
     每 30 分钟自动生成到 output 分支,无需手动维护
   · 想微调:每个 ①②③ 块独立,可整块删除或改动,不影响其他块
   ============================================================
 -->
 
 <!-- ① 头图:天蓝→紫渐变波浪 + 签名 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00EEFF,100:6600FF&height=170&section=header&text=Hi%2C%20I%27m%20fsender%20%F0%9F%91%8B&fontSize=44&fontAlignY=32&desc=Just%20a%20programmist%20instead%20of%20a%20programmer.&descAlignY=57&descSize=16" alt="header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00EEFF,100:6600FF&height=170&section=header&text=Hi%2C%20I%27m%20friendshipender%20%F0%9F%91%8B&fontSize=42&fontAlignY=32&desc=Just%20a%20programmist%20instead%20of%20a%20programmer.&descAlignY=57&descSize=16" alt="header" width="100%" />
 
 <!-- ② 一句话区(纯手写,想改随时 commit) -->
 🔭 硬件折腾党:ESP32 / M5Stack / CardputerZero / OLED 小玩具
 ⚡ 也写自动化工具,喜欢让重复劳动全部自己跑掉
 
-<h3>🧰 Tech Stack</h3>
-<!-- ③ 技术徽章(两行,可增删) -->
+<h3>🧰 技术栈</h3>
+<!-- ③ 技术徽章(自然换行,可增删) -->
 <img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/-ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 <img src="https://img.shields.io/badge/-M5Stack-111111?style=for-the-badge&logoColor=white" />
-&nbsp;
 <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
 <img src="https://img.shields.io/badge/-PlatformIO-FF2D20?style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/-STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
-<br/>
 <img src="https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 <img src="https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
 <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-&nbsp;
 <img src="https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/-Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
 
@@ -63,13 +60,6 @@
     <img height="150" src="https://streak-stats.demolab.com?user=fsender&theme=tokyonight&hide_border=true" alt="commit streak" />
   </a>
 </div>
-
-<!-- ⑥ 贪吃蛇:每日自动重建,自适应明暗主题 -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fsender/fsender/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fsender/fsender/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/fsender/fsender/output/github-contribution-grid-snake.svg" />
-</picture>
 
 <h3>📮 Connect</h3>
 <!-- ⑦ 联系与访客统计 -->

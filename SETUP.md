@@ -7,7 +7,7 @@
 
 | 组件 | 来源 | 刷新频率 |
 |---|---|---|
-| 🐍 贪吃蛇动画 | [Platane/snk](https://github.com/Platane/snk) | 每次 workflow 运行 |
+| 📊 GitHub Stats 横幅 | `scripts/stats-badge.mjs`(官方 GraphQL API) | 每次 workflow 运行 |
 | 🎮 米哈游体力徽章 | `scripts/mihoyo-note.mjs`(米游社实时便笺 API) | 每 30 分钟 |
 
 ## 启用米哈游体力徽章(一次性)
